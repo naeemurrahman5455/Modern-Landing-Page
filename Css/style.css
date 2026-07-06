@@ -1,0 +1,217 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+        background-color: rgba(255, 255, 255, 0.534);
+}
+.main-header-container{
+width: 100%;
+height: 80px;
+background-color:blue;
+display: flex;
+padding: 0 20px;
+box-shadow: 0px 11px 16px -9px blue;
+}
+.header-logo{
+    width: 10%;
+    /* background-color: blueviolet; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header-logo img{
+    width: 100px;
+    height: 35px;
+    /* height: 80px; */
+    border-radius: 20px;
+
+}
+.header-menu{
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.heading-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 15px; */
+    
+}
+.heading-item li{
+    list-style-type: none;
+}
+.heading-item li a{
+    text-decoration: none;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-family: "Nunito Sans", sans-serif;
+    padding: 10px;
+}
+.heading-item li a:hover{
+    background-color: white;
+    cursor: pointer;
+    color:blue;
+    border-radius: 10px;
+}
+.heading-item li a:active{
+    background-color: white;
+    color: blue;
+    border-radius: 10px;
+}
+.header-button{
+    width: 25%;
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.header-button button{
+    background-color: white;
+    padding: 10px 20px 10px 20px;
+    border: none;
+    border-radius: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+/* Hero section Design Started */
+
+.hero-text-main-container{
+    padding-top: 30px;
+    /* background-color: rgba(116, 116, 231, 0.534); */
+    height: 85vh;
+    display: flex;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.child-text-container{
+    width: 50%;
+    /* background-color: azure; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-text-child{
+width: 80%;
+}
+.hero-text-child h2{
+    color: blue;
+    font-size: 3rem;
+    font-weight: 800;
+    padding-bottom: 10px;
+    text-align: start;
+}
+.hero-text-child p{
+    font-size: 18px;
+     padding-bottom: 10px;
+    text-align: justify;
+}
+.hero-image-main-container{
+    width: 50%;
+    /* background-color:aqua; */
+}
+
+.button button{
+    margin-right: 25px;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.hero-image-main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child-container-image img{
+    height: 300px;
+    border-radius: 15px;
+}
+
+/* Hero section Design End */
+
+/* Why Choose Us Starts*/
+.main-wh-cards{
+    width: 100%;
+    padding: 0 20px 50px 20px;
+    background-color: #ffffff;
+ 
+    
+}
+
+.child-heading-main{
+    width: 50%;
+    text-align: center;
+    padding-bottom: 50px;
+}
+.heading-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards-heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.child-heading-main h2{
+    font-size: 35px;
+    color:blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-bottom: 10px;
+
+}
+.child-heading-main p{
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 18px;
+}
+
+
+.Fast-Performance{
+    width: 32%;
+    background-color: white;
+    box-shadow: 0px 11px 16px -9px blue;
+    padding: 15px 15px 15px 15px;
+    border: 1px solid blue;
+    border-radius: 15px;
+    text-align: center;
+
+}
+.Modern-Responsive-Design{
+        width: 32%;
+    background-color: white;
+    box-shadow: 0px 11px 16px -9px blue;
+    padding: 15px 25px 15px 15px;
+     border: 1px solid blue;
+    border-radius: 15px;
+    text-align: center;
+}
+.Secure-Reliable{
+        width: 32%;
+    background-color: white;
+    box-shadow: 0px 11px 16px -9px blue;
+    padding: 15px 15px 25px 15px;
+     border: 1px solid blue;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+
+
+
+/* Why Choose Us End */
